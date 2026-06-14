@@ -1,0 +1,8 @@
+services:
+  bot:
+    build: .
+    container_name: jr_ai_bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    command: python -m my_bot.main
